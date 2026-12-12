@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gopls-mcp-server": {
+      "command": "go",
+      "args": [
+        "run",
+        "golang.org/x/tools/gopls@latest",
+        "mcp"
+      ]
+    }
+  }
+}
