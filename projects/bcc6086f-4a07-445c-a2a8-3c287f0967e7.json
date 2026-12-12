@@ -1,0 +1,16 @@
+{
+  "id": "bcc6086f-4a07-445c-a2a8-3c287f0967e7",
+  "name": "vbng",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///home/danish/repos/vbng"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

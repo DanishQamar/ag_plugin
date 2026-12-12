@@ -1,0 +1,18 @@
+{
+  "id":  "91f1d9c2-b362-4dbd-9dc2-fa7a704556e4",
+  "name":  "frontend",
+  "projectResources":  {
+    "resources":  [
+      {
+        "gitFolder":  {
+          "folderUri":  "file:///home/danish/repos/frontend"
+        }
+      }
+    ]
+  },
+  "permissionGrants":  {
+    "v2Migrated":  true
+  },
+  "settings":  {},
+  "isWorkspaceOnly":  false
+}

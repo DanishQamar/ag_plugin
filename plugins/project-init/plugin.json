@@ -1,0 +1,12 @@
+{
+  "name": "project-init",
+  "displayName": "Project Init Rules",
+  "version": "1.0.0",
+  "description": "Core workflow rules enforcing plan-first execution, quota efficiency, progress tracking, and memory safety gates.",
+  "author": "Danish Qamar",
+  "suggestedPrompts": [
+    "Draft an implementation plan before making any code changes",
+    "Check available RAM before running builds, tests, or migrations",
+    "Track implementation progress step by step in task.md"
+  ]
+}

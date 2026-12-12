@@ -1,0 +1,18 @@
+{
+  "id": "e4f856b3-c7a8-42bc-b0ca-54b511dc3b53",
+  "name": "api",
+  "projectResources": {
+    "resources": [
+      {
+        "gitFolder": {
+          "folderUri": "file:///home/danish/repos/api"
+        }
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

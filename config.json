@@ -1,0 +1,20 @@
+{
+  "plugins": {
+    "swarm": {
+      "enabled": true
+    }
+  },
+  "userSettings": {
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "browserJsExecutionPolicy": "BROWSER_JS_EXECUTION_POLICY_DISABLED",
+    "globalPermissionGrants": {
+      "allow": [
+        "execute_url(localhost)"
+      ]
+    },
+    "permissionGrantsV2Migrated": true,
+    "permissionPreset": "AGENT_PERMISSION_PRESET_TURBO",
+    "remoteControlHostname": "danish-asus-stellar-crater",
+    "sandboxEnabledAtV2Migration": true
+  }
+}
